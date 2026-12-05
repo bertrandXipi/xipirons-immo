@@ -1,0 +1,49 @@
+# robots.txt — https://immo.xipirons.fr/
+# Accès ouvert aux moteurs de recherche traditionnels et aux moteurs de recherche / agents IA.
+# Contexte structuré pour agents IA : https://immo.xipirons.fr/llms.txt
+
+# Moteurs de recherche traditionnels
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# Recherche IA & récupération temps réel (ChatGPT Search, Perplexity, Claude, Gemini)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Règle par défaut (couvre tous les autres moteurs et agents)
+User-agent: *
+Allow: /
+
+# Plan du site & fichier contexte IA
+Sitemap: https://immo.xipirons.fr/sitemap.xml
+# LLMs: https://immo.xipirons.fr/llms.txt

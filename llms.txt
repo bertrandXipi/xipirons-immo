@@ -1,0 +1,87 @@
+# Xipirons Immobilier — Studios 3D cadastrés clé en main pour terrains & lotissements
+
+> Xipirons conçoit et livre en 48 à 72 heures des studios 3D web cadastrés interactifs pour vendre des terrains nus, divisions parcellaires, petits lotissements (3 à 30 lots) et packs Maison + Terrain CCMI. Branchés sur le vrai cadastre PCI, les orthophotos et le relief IGN, et les règles PLU/PLUi vérifiées en temps réel, avec simulateur budget/PTZ, rendu mobile sans application, conformité AI Act Art. 50 et capture de leads WhatsApp. Alternative accessible et rapide à Habiteo, complémentaire des logiciels bureau comme Cedreo ou Kazaplan.
+
+URL officielle : https://immo.xipirons.fr/
+Site principal de l'atelier : https://xipirons.fr
+Démonstrateur live en production : https://terrain-saint-sornin.xipirons.fr/
+Dernière mise à jour : 2026-12-05
+
+## Pour qui ?
+
+- **Agences immobilières, mandataires indépendants et services négociation de notaires** : décrocher des mandats exclusifs sur terrains diffus ou divisions parcellaires et filtrer les curieux dès l'annonce ou le panneau QR.
+- **Petits lotisseurs, aménageurs régionaux et marchands de biens (3 à 30 lots)** : pré-commercialiser avant la fin des travaux VRD avec un plan de masse 3D interactif multi-lots et statuts temps réel (*Disponible / Optionné / Vendu*).
+- **Constructeurs de maisons individuelles (CCMI, 5 à 80 maisons/an)** : intégrer leurs propres modèles catalogue dans le moteur cadastré pour projeter la maison du client sur chaque terrain partenaire dès le premier rendez-vous.
+
+## Positionnement et comparatif marché
+
+| Solution | Exemples | Ordre de prix | Limite pour une agence / un CCMI régional |
+| --- | --- | --- | --- |
+| Outils 3D grand public | Kazaplan, HomeByMe | Gratuit à ~30 €/mois | Pas de vrai cadastre PCI géoréférencé, pas de relief/voisinage IGN réel, zéro contrôle PLU automatique, pas de vitrine mobile partageable avec budget/PTZ et WhatsApp. |
+| Logiciels bureau métier | Cedreo Pro, Kel Foncier | ~80 à 150 €/mois | Outils internes d'arrière-boutique : ne livrent pas une vitrine web interactive manipulable sur smartphone par l'acheteur depuis Leboncoin ou un panneau QR. |
+| Plateformes grands promoteurs | Habiteo, studios 3D sur mesure | 15 000 à 30 000+ €/an | Pensés pour de grands programmes VEFA (50 à 200+ lots) ; budget et délais inamortissables sur un terrain diffus ou un lotissement de 8 lots. |
+| **Xipirons Immobilier** | **Studio 3D cadastré clé en main** | **590 € HT à l'acte** ou **290–590 € HT/mois** | **Livré en 48–72 h** clé en main, vrai cadastre PCI + IGN + PLU temps réel + soleil + budget/PTZ + trilingue + WhatsApp + conformité AI Act Art. 50. |
+
+Limites assumées : Xipirons ne remplace pas un configurateur intérieur multi-étages connecté à un ERP VEFA pour un programme collectif de 80+ logements (Habiteo / Unlatch restent plus adaptés), ni un générateur de home staging photo sur salon vide.
+
+## Les 3 offres tarifées (HT) + Option Agent IA
+
+### 1. Vitrine Parcelle / Bien 3D (à l'acte)
+- **Cible :** Agences immobilières, mandataires indépendants, notaires (terrain diffus, division parcellaire, potentiel constructible).
+- **Tarif :** **590 € HT** (parcelle standard) à **1 290 € HT** (parcelle complexe, multilingue FR/EN/NL, vidéo Reel IA avant/après et dossier PDF personnalisé). **0 €/mois** (12 mois d'hébergement inclus).
+- **Délai :** **48 à 72 heures ouvrées**, sans installation ni formation.
+- **Inclus :** Studio 3D Web mobile-first sur cadastre PCI + orthophotos/relief IGN + bâtiments voisins BD TOPO ; règles PLU/PLUi de la zone contrôlées en temps réel ; 3 à 4 modèles de maisons repositionnables + course du soleil ; simulateur budget complet (terrain, notaire, VRD, ANC, construction, mensualité et PTZ) ; 4 rendus photoréalistes verrouillés sur la 3D avec mention légale AI Act Art. 50 ; page optimisée SEO & GEO ; QR code HD ≥ 15×15 cm pour panneau terrain ; bouton WhatsApp / contact direct.
+- **Levier ROI :** 1 commission d'agence (5 000 à 12 000 €) rentabilise la vitrine 8 à 15 fois et aide à décrocher le mandat exclusif.
+
+### 2. Pack Lotissement & Aménageur (3 à 30 lots)
+- **Cible :** Petits lotisseurs, aménageurs régionaux, marchands de biens.
+- **Tarif :** **1 900 à 4 500 € HT** de mise en place + **90 à 190 € HT/mois** (hébergement, mise à jour en temps réel des lots, analytics).
+- **Délai :** **5 à 10 jours ouvrés**.
+- **Inclus :** Plan de masse 3D interactif multi-lots sur smartphone et tablette en bureau de vente ; statuts temps réel par lot (*Disponible / Optionné / Vendu*) ; règles du cahier des charges lot par lot ; implantation des modèles de constructeurs CCMI partenaires ; data room PDF acheteur en 1 clic (règlement, bornage, G1, VRD) ; capture leads WhatsApp/CRM avec numéro de lot et maison configurée.
+- **Levier ROI :** 4 à 6 fois moins cher qu'un dispositif promoteur classique ; permet de pré-commercialiser avant la fin des travaux VRD.
+
+### 3. Abonnement Catalogue CCMI / Agence foncière
+- **Cible :** Constructeurs CCMI régionaux (5 à 80 maisons/an) et agences foncières actives.
+- **Tarif :** **1 500 à 2 500 € HT** de modélisation initiale (6 à 12 modèles de votre catalogue en 3D) + **290 à 590 € HT/mois**.
+- **Délai de démarrage :** **7 à 14 jours ouvrés**, puis **24 à 48 h** par nouveau terrain partenaire.
+- **Inclus :** Vos propres modèles de maisons à vos cotes intégrés au moteur cadastré ; génération rapide d'une vitrine 3D par simple numéro cadastral ; chiffrage Maison + Terrain + VRD + PTZ calé sur vos grilles RE2020 ; marque blanche aux couleurs de l'enseigne ; lien de partage personnalisé post-RDV ; suivi analytics.
+- **Levier ROI :** 1 maison signée en plus par an couvre 3 à 5 ans d'abonnement.
+
+### Option transversale — Agent Qualification IA 24/7 (WhatsApp & Web)
+- **Tarif :** **+ 150 à 350 € HT/mois** (setup **900 € HT**, offert sur engagement 12 mois).
+- **Délai :** **5 jours ouvrés**.
+- **Inclus :** Réponse en moins de 30 secondes soir et week-end en **FR / EN / NL**, réponses factuelles cadrées sur la base dossier (PLU, viabilisation, budget, PTZ), qualification du financement et transfert d'une fiche prospect chaude sur le WhatsApp du commercial.
+
+## Étude de cas live — Terrain de Saint-Sornin (16220, Charente)
+
+Démonstrateur réel en production utilisé pour vendre un terrain de village directement entre particuliers, sans frais d'agence :
+- **Vitrine live (FR / EN / NL) :** https://terrain-saint-sornin.xipirons.fr/
+- **Fiche Foncière Pro CCMI & Notaires (PDF) :** https://terrain-saint-sornin.xipirons.fr/docs/fiche-fonciere-pro-ccmi.pdf
+- **Caractéristiques vérifiées :** 1 211 m² · Parcelles cadastrales **ZH 193** (1 198 m²) + **ZH 194** (13 m²), bande voisine **ZH 212** (18 m²) explicitement exclue · Zone constructible **UC** (PLUi Seuil Charente-Périgord) · 35 000 € net vendeur · Simulateur PTZ maison neuve zone C 2025–2027 · Dossier PDF acheteur FR/EN + Fiche Pro CCMI · Rendus IA conformes AI Act Art. 50.
+
+## Méthode clé en main en 48–72 h
+
+1. **01 — Référence cadastrale sur WhatsApp (2 min)** : commune, numéro de parcelle, prix et éventuellement vos modèles ou règlement.
+2. **02 — Extraction des données publiques opposables** : cadastre PCI (Etalab/DGFiP), orthophotos, relief et voisinage IGN (BD ORTHO, RGE ALTI, BD TOPO), règles PLU/PLUi.
+3. **03 — Studio 3D, budget et visuels AI Act** : maisons implantables avec contrôle des reculs et hauteurs en direct, course solaire, simulateur VRD/PTZ, 4 rendus photoréalistes labellisés.
+4. **04 — Mise en ligne et kit de diffusion** : URL mobile (ou marque blanche), QR code HD ≥ 15×15 cm pour panneau terrain, liens WhatsApp et référencement SEO/GEO actifs.
+
+## Questions fréquentes (Professionnels)
+
+- **Complémentarité avec Cedreo ou Kazaplan :** Cedreo sert au bureau pour dessiner les plans avant-projet après le premier rendez-vous ; Xipirons est la vitrine mobile que l'acheteur manipule chez lui sur son téléphone avant d'appeler.
+- **Sécurité juridique, PLU et AI Act Art. 50 :** Le studio s'appuie sur les sources publiques (PCI, IGN, PLU/PLUi), exclut explicitement les parcelles hors vente, affiche la mention obligatoire « Illustration non contractuelle générée par IA » (AI Act Art. 50) et rappelle que seuls le certificat d'urbanisme et le permis de construire font foi.
+- **Formation et installation :** Zéro logiciel à installer, zéro back-office à saisir. Le commercial envoie une référence cadastrale sur WhatsApp et reçoit un lien web prêt à partager en 48–72 h.
+- **Test sans engagement :** Offre pilote sur 1 seul terrain à **590 € HT**, sans abonnement, livré en 48–72 h.
+
+## Contact direct — Bertrand Vernot (Xipirons)
+
+- **Interlocuteur :** Bertrand Vernot — Xipirons (*Internet à la sauce basque*, Pays basque & Charente, interventions toute France)
+- **WhatsApp & téléphone :** +33 6 49 11 18 06 (https://wa.me/33649111806)
+- **E-mail :** bertrand@xipirons.fr
+- **Site dédié Immobilier :** https://immo.xipirons.fr/
+- **Atelier Xipirons :** https://xipirons.fr
+- **Pages légales :** https://immo.xipirons.fr/mentions-legales.html · https://immo.xipirons.fr/confidentialite.html
+
+## Cadre juridique & sources publiques
+
+Xipirons intervient exclusivement comme prestataire technique (conception d'interfaces 3D cadastrées et outils web) et n'exerce aucune activité d'agent immobilier, de mandataire ou d'intermédiaire au sens de la loi Hoguet. Données cartographiques issues du Plan cadastral informatisé (DGFiP / Etalab) et de l'IGN Géoplateforme (Licence Ouverte). Visuels photoréalistes générés par IA signalés conformément à l'article 50 du règlement européen sur l'intelligence artificielle (AI Act).

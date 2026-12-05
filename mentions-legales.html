@@ -1,0 +1,711 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mentions légales — Xipirons Immobilier</title>
+  <meta name="description" content="Mentions légales du site immo.xipirons.fr : éditeur Bertrand Vernot (Xipirons), hébergement GitHub Pages, données publiques IGN/DGFiP et transparence AI Act Art. 50.">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://immo.xipirons.fr/mentions-legales.html">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=20261205161831">
+  <style>
+    /* Gabarit éditorial dédié aux pages légales — fidèle à la DA Xipirons (Doc.module.css) */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body.doc-page {
+      margin: 0;
+      background: var(--paper, #ffffff);
+      color: var(--ink, #000000);
+      font-family: var(--font-sans, "Mona Sans", system-ui, -apple-system, sans-serif);
+      font-size: 1rem;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    body.doc-page a:focus-visible {
+      outline: none;
+      box-shadow: var(--focus-ring, 0 0 0 2px #ffffff, 0 0 0 5px #000000, 0 0 0 8px #06f274);
+      border-radius: 4px;
+    }
+    .doc-skip {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+    }
+    .doc-skip:focus {
+      left: 1rem;
+      top: 1rem;
+      z-index: 100;
+      padding: 0.65rem 1.1rem;
+      border-radius: 999px;
+      background: #141a4a;
+      color: #ffffff;
+      text-decoration: none;
+      box-shadow: var(--focus-ring, 0 0 0 2px #ffffff, 0 0 0 5px #000000, 0 0 0 8px #06f274);
+    }
+    .doc-header-wrap {
+      position: sticky;
+      top: 0.75rem;
+      z-index: 40;
+      padding-inline: var(--gutter, clamp(1rem, 0.5rem + 2.5vw, 3rem));
+      margin-top: 0.75rem;
+    }
+    .doc-header {
+      max-width: 72rem;
+      margin: 0 auto;
+      min-height: 4rem;
+      padding: 0.5rem 0.75rem 0.5rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      border-radius: 999px;
+      background: rgb(255 255 255 / 0.88);
+      backdrop-filter: blur(18px) saturate(1.6);
+      -webkit-backdrop-filter: blur(18px) saturate(1.6);
+      border: 1px solid rgb(20 26 74 / 0.08);
+      box-shadow: 0 0.5rem 2rem rgb(20 26 74 / 0.08);
+    }
+    .doc-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      color: #000000;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .doc-brand svg {
+      height: 2.15rem;
+      width: auto;
+      display: block;
+    }
+    .doc-brand-tag {
+      font-family: var(--font-mono, "JetBrains Mono", ui-monospace, monospace);
+      font-size: 0.6875rem;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--accent-ink, #4c5ad6);
+      padding: 0.2rem 0.55rem;
+      border-radius: 999px;
+      background: #eef0ff;
+    }
+    .doc-nav {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+    .doc-nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 2.75rem;
+      padding: 0 0.9rem;
+      border-radius: 999px;
+      color: var(--ink, #000000);
+      font-size: 0.875rem;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+    .doc-nav a:hover {
+      background: var(--surface, #f4f4f4);
+      color: var(--accent-ink, #4c5ad6);
+    }
+    .doc-nav a.doc-nav-cta {
+      background: linear-gradient(100deg, #b8c1ff, #9ff9c8);
+      color: #000000;
+      font-weight: 600;
+    }
+    .doc-nav a.doc-nav-cta:hover {
+      background: #141a4a;
+      color: #ffffff;
+    }
+    .doc-container {
+      max-width: var(--max-width, 80rem);
+      margin: 0 auto;
+      padding-inline: var(--gutter, clamp(1rem, 0.5rem + 2.5vw, 3rem));
+    }
+    .doc-hero {
+      padding: clamp(2.5rem, 6vw, 4.5rem) 0 clamp(1.5rem, 3vw, 2.5rem);
+      border-bottom: 1px solid var(--line, #e2e2e2);
+    }
+    .doc-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      min-height: 2.75rem;
+      margin-bottom: 1rem;
+      font-family: var(--font-mono, "JetBrains Mono", ui-monospace, monospace);
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-ink, #4c5ad6);
+      text-decoration: none;
+    }
+    .doc-back:hover {
+      text-decoration: underline;
+      text-underline-offset: 0.25em;
+    }
+    .doc-kicker {
+      margin: 0 0 0.75rem;
+      font-family: var(--font-mono, "JetBrains Mono", ui-monospace, monospace);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-ink, #4c5ad6);
+    }
+    .doc-title {
+      margin: 0;
+      font-size: clamp(2.25rem, 1.4rem + 3.6vw, 4.25rem);
+      font-weight: 650;
+      font-stretch: 110%;
+      font-variation-settings: "wdth" 110;
+      line-height: 0.98;
+      letter-spacing: -0.02em;
+      color: var(--ink, #000000);
+    }
+    .doc-dot {
+      display: inline-block;
+      width: 0.2em;
+      height: 0.2em;
+      margin-left: 0.06em;
+      border-radius: 50%;
+      background: radial-gradient(circle, #7182ff 0%, #06f274 100%);
+      vertical-align: baseline;
+    }
+    .doc-meta {
+      margin: 1.25rem 0 0;
+      font-family: var(--font-mono, "JetBrains Mono", ui-monospace, monospace);
+      font-size: 0.75rem;
+      letter-spacing: 0.04em;
+      color: var(--ink-soft, #3e3e3e);
+    }
+    .doc-layout {
+      display: grid;
+      gap: 2.5rem;
+      padding: 2.5rem 0 4.5rem;
+    }
+    @media (min-width: 64rem) {
+      .doc-layout {
+        grid-template-columns: 15.5rem minmax(0, 1fr);
+        gap: clamp(3rem, 6vw, 6rem);
+        align-items: start;
+      }
+    }
+    .doc-toc {
+      padding: 1.25rem 1.5rem;
+      border-radius: 1.25rem;
+      background: var(--surface, #f4f4f4);
+    }
+    @media (min-width: 64rem) {
+      .doc-toc {
+        position: sticky;
+        top: 6.25rem;
+        padding: 0;
+        background: none;
+      }
+    }
+    .doc-toc-title {
+      margin: 0 0 0.75rem;
+      font-family: var(--font-mono, "JetBrains Mono", ui-monospace, monospace);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-soft, #3e3e3e);
+    }
+    .doc-toc-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+    }
+    @media (min-width: 64rem) {
+      .doc-toc-list {
+        border-left: 1px solid var(--line, #e2e2e2);
+      }
+    }
+    .doc-toc-link {
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+      min-height: 2.75rem;
+      padding: 0.6rem 0 0.6rem 1rem;
+      margin-left: -1px;
+      border-left: 2px solid transparent;
+      color: var(--ink, #000000);
+      font-size: 0.875rem;
+      line-height: 1.35;
+      text-decoration: none;
+    }
+    .doc-toc-link:hover {
+      border-left-color: var(--accent-deep, #7182ff);
+      color: var(--accent-ink, #4c5ad6);
+    }
+    .doc-toc-num {
+      font-family: var(--font-mono, "JetBrains Mono", ui-monospace, monospace);
+      font-size: 0.6875rem;
+      color: var(--ink-soft, #3e3e3e);
+    }
+    .doc-prose {
+      min-width: 0;
+      max-width: 44rem;
+      font-size: 1.03125rem;
+      line-height: 1.7;
+    }
+    .doc-section {
+      padding-block: 2.25rem;
+      border-top: 1px solid var(--line, #e2e2e2);
+      scroll-margin-top: 6rem;
+    }
+    .doc-section:first-child {
+      padding-top: 0;
+      border-top: 0;
+    }
+    .doc-section-kicker {
+      margin: 0 0 0.45rem;
+      font-family: var(--font-mono, "JetBrains Mono", ui-monospace, monospace);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent-ink, #4c5ad6);
+    }
+    .doc-prose h2 {
+      margin: 0 0 1.25rem;
+      font-size: clamp(1.45rem, 1.15rem + 1.1vw, 2rem);
+      font-weight: 650;
+      font-stretch: 104%;
+      font-variation-settings: "wdth" 104;
+      line-height: 1.12;
+      letter-spacing: -0.015em;
+      color: var(--ink, #000000);
+    }
+    .doc-prose p,
+    .doc-prose li {
+      color: var(--ink-soft, #3e3e3e);
+    }
+    .doc-prose p {
+      margin: 0 0 1rem;
+      max-width: 68ch;
+    }
+    .doc-prose p:last-child {
+      margin-bottom: 0;
+    }
+    .doc-prose strong {
+      color: var(--ink, #000000);
+    }
+    .doc-prose ul {
+      margin: 0 0 1rem;
+      padding-left: 1.25rem;
+    }
+    .doc-prose li + li {
+      margin-top: 0.45rem;
+    }
+    .doc-prose ul li::marker {
+      color: var(--accent-deep, #7182ff);
+    }
+    .doc-prose a {
+      color: var(--ink, #000000);
+      text-decoration: underline;
+      text-decoration-color: var(--accent-deep, #7182ff);
+      text-decoration-thickness: 2px;
+      text-underline-offset: 0.2em;
+    }
+    .doc-prose a:hover {
+      color: var(--accent-ink, #4c5ad6);
+    }
+    .doc-fields {
+      margin: 0 0 1.25rem;
+      border-top: 1px solid var(--line, #e2e2e2);
+    }
+    .doc-field-row {
+      display: grid;
+      gap: 0.2rem 1.5rem;
+      padding-block: 0.85rem;
+      border-bottom: 1px solid var(--line, #e2e2e2);
+    }
+    @media (min-width: 40rem) {
+      .doc-field-row {
+        grid-template-columns: minmax(0, 14.5rem) minmax(0, 1fr);
+        align-items: baseline;
+      }
+    }
+    .doc-field-row dt {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--ink, #000000);
+    }
+    .doc-field-row dd {
+      margin: 0;
+      color: var(--ink-soft, #3e3e3e);
+      overflow-wrap: anywhere;
+    }
+    .doc-callout {
+      margin: 1.5rem 0 0;
+      padding: 1.5rem;
+      border-radius: 1.5rem;
+      background: #141a4a;
+      color: #ffffff;
+      position: relative;
+      overflow: hidden;
+    }
+    .doc-callout::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 92% 10%, rgb(113 130 255 / 0.28), transparent 45%),
+        radial-gradient(circle at 8% 95%, rgb(6 242 116 / 0.14), transparent 40%);
+      pointer-events: none;
+    }
+    .doc-callout > * {
+      position: relative;
+    }
+    .doc-callout-title {
+      margin: 0 0 0.5rem;
+      font-family: var(--font-mono, "JetBrains Mono", ui-monospace, monospace);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #06f274;
+    }
+    .doc-callout p {
+      color: #dfe2f7;
+    }
+    .doc-callout strong,
+    .doc-callout a {
+      color: #ffffff;
+    }
+    .doc-footer {
+      border-top: 1px solid var(--line, #e2e2e2);
+      background: var(--surface, #f4f4f4);
+      padding: 3rem 0;
+    }
+    .doc-footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 2rem;
+    }
+    .doc-footer-brand {
+      display: grid;
+      gap: 0.75rem;
+    }
+    .doc-footer-brand svg {
+      height: 3.5rem;
+      width: auto;
+      color: #000000;
+    }
+    .doc-footer-baseline {
+      margin: 0;
+      font-family: var(--font-mono, "JetBrains Mono", ui-monospace, monospace);
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-soft, #3e3e3e);
+    }
+    .doc-footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+      align-items: center;
+    }
+    .doc-footer-links a {
+      min-height: 2.75rem;
+      display: inline-flex;
+      align-items: center;
+      font-size: 0.875rem;
+      color: var(--ink, #000000);
+      text-decoration: none;
+    }
+    .doc-footer-links a:hover {
+      color: var(--accent-ink, #4c5ad6);
+      text-decoration: underline;
+      text-underline-offset: 0.25em;
+    }
+    .doc-footer-note {
+      width: 100%;
+      margin: 0;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--line, #e2e2e2);
+      font-size: 0.8125rem;
+      color: var(--ink-soft, #3e3e3e);
+    }
+    @media (max-width: 40rem) {
+      .doc-nav a:not(.doc-nav-cta) {
+        display: none;
+      }
+      .doc-header {
+        padding: 0.45rem 0.6rem 0.45rem 1rem;
+      }
+    }
+  </style>
+</head>
+<body class="doc-page">
+  <a class="doc-skip" href="#contenu">Aller au contenu</a>
+
+  <div class="doc-header-wrap">
+    <header class="doc-header">
+      <a class="doc-brand" href="./" aria-label="Xipirons Immobilier — Accueil">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 170" role="img" aria-hidden="true">
+          <g fill="none" stroke="currentColor">
+            <clipPath id="ml-clip-xipi"><rect x="0" y="18" width="176" height="62.5"/></clipPath>
+            <g clip-path="url(#ml-clip-xipi)" stroke-linecap="butt" stroke-linejoin="round">
+              <path d="M10.5 14.7 L54 83.3" stroke-width="11.6"/>
+              <path d="M54 14.7 L11 83.3" stroke-width="11.6"/>
+              <path d="M72.8 18 V80.5" stroke-width="13"/>
+              <path d="M98.8 18 V80.5" stroke-width="13"/>
+              <path d="M92.3 24 H113 A15.7 15 0 0 1 113 54 H92.3" stroke-width="12.2"/>
+              <path d="M151.5 18 V80.5" stroke-width="13"/>
+            </g>
+            <path d="M6 92.5 H228" stroke-width="9.6" stroke-linecap="butt"/>
+            <clipPath id="ml-clip-rons"><rect x="0" y="104" width="232" height="63"/></clipPath>
+            <g clip-path="url(#ml-clip-rons)" stroke-linecap="butt" stroke-linejoin="round">
+              <path d="M11.5 104 V167" stroke-width="13"/>
+              <path d="M5 110 H28 A14.8 14.6 0 0 1 28 139.2 H5" stroke-width="12.2"/>
+              <path d="M32.4 136.5 L46 170" stroke-width="13.5"/>
+              <path d="M85.5 110.8 A21.6 24.7 0 1 0 85.5 160.2 A21.6 24.7 0 1 0 85.5 110.8" stroke-width="13.4"/>
+              <path d="M129.2 104 V167" stroke-width="12.4"/>
+              <path d="M130 101 L165.4 170" stroke-width="12.6"/>
+              <path d="M166.6 104 V167" stroke-width="13"/>
+              <path d="M220.5 119 C217.5 112.5 211.5 110.3 204 110.3 C195 110.3 189.6 115.2 189.6 121.8 C189.6 130 197 132.6 204.5 135.4 C213.5 138.6 220.7 141.8 220.7 149.8 C220.7 156.8 213.8 160.8 204 160.8 C195.5 160.8 189.8 157 186.6 149.5" stroke-width="12.6"/>
+            </g>
+            <path d="M200 0 C187.5 0 179.5 11 179.2 28 C179 42 181.5 52 184.5 60.5 C186 64 214 64 215.5 60.5 C218.5 52 221 42 220.8 28 C220.5 11 212.5 0 200 0 Z M189.8 47.8 C192 47.8 193.2 50.5 193.2 53.6 C193.2 56.8 192 59.4 189.8 59.4 C187.6 59.4 186.6 56.8 186.6 53.6 C186.6 50.5 187.6 47.8 189.8 47.8 Z M210.2 47.8 C212.4 47.8 213.4 50.5 213.4 53.6 C213.4 56.8 212.4 59.4 210.2 59.4 C208 59.4 206.8 56.8 206.8 53.6 C206.8 50.5 208 47.8 210.2 47.8 Z" fill="currentColor" stroke="none" fill-rule="evenodd"/>
+            <g stroke-linecap="round">
+              <path d="M199 64.5 C191 67.5 181 67 177 60.8" stroke-width="6.4"/>
+              <path d="M201 64.5 C209 67.5 219 67 223 60.8" stroke-width="6.4"/>
+              <path d="M199 71.3 C193 72.8 185 72.8 180.5 71.5" stroke-width="5.4"/>
+              <path d="M201 71.3 C207 72.8 215 72.8 219.5 71.5" stroke-width="5.4"/>
+              <path d="M199.2 74 C197 77.5 192.5 76.8 189.2 80" stroke-width="5.2"/>
+              <path d="M200.8 74 C203 77.5 207.5 76.8 210.8 80" stroke-width="5.2"/>
+            </g>
+          </g>
+        </svg>
+        <span class="doc-brand-tag">Immo</span>
+      </a>
+      <nav class="doc-nav" aria-label="Navigation principale">
+        <a href="./#offres">Offres</a>
+        <a href="./#cas-saint-sornin">Étude de cas</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a class="doc-nav-cta" href="./">Retour au site</a>
+      </nav>
+    </header>
+  </div>
+
+  <main id="contenu" class="doc-container">
+    <section class="doc-hero">
+      <a class="doc-back" href="./">← Retour à immo.xipirons.fr</a>
+      <p class="doc-kicker">Informations légales</p>
+      <h1 class="doc-title">Mentions légales<span class="doc-dot" aria-hidden="true"></span></h1>
+      <p class="doc-meta">Site : https://immo.xipirons.fr/ · Dernière mise à jour : 5 décembre 2026</p>
+    </section>
+
+    <div class="doc-layout">
+      <aside class="doc-toc" aria-label="Sommaire">
+        <p class="doc-toc-title">Sommaire</p>
+        <ol class="doc-toc-list">
+          <li><a class="doc-toc-link" href="#editeur"><span class="doc-toc-num">01</span><span>Éditeur du site</span></a></li>
+          <li><a class="doc-toc-link" href="#hebergement"><span class="doc-toc-num">02</span><span>Hébergement</span></a></li>
+          <li><a class="doc-toc-link" href="#statut"><span class="doc-toc-num">03</span><span>Nature des prestations</span></a></li>
+          <li><a class="doc-toc-link" href="#donnees-publiques"><span class="doc-toc-num">04</span><span>Données IGN, DGFiP &amp; PLU</span></a></li>
+          <li><a class="doc-toc-link" href="#ai-act"><span class="doc-toc-num">05</span><span>Transparence IA (AI Act)</span></a></li>
+          <li><a class="doc-toc-link" href="#propriete"><span class="doc-toc-num">06</span><span>Propriété intellectuelle</span></a></li>
+          <li><a class="doc-toc-link" href="#donnees-perso"><span class="doc-toc-num">07</span><span>Données personnelles</span></a></li>
+        </ol>
+      </aside>
+
+      <div class="doc-prose">
+        <section id="editeur" class="doc-section">
+          <p class="doc-section-kicker">01 · Identification</p>
+          <h2>Éditeur du site</h2>
+          <dl class="doc-fields">
+            <div class="doc-field-row">
+              <dt>Dénomination</dt>
+              <dd>Xipirons — Bertrand Vernot</dd>
+            </div>
+            <div class="doc-field-row">
+              <dt>Directeur de la publication</dt>
+              <dd>Bertrand Vernot</dd>
+            </div>
+            <div class="doc-field-row">
+              <dt>Adresse</dt>
+              <dd>Calle de Acin 15, 22700 Jaca (Huesca), Espagne</dd>
+            </div>
+            <div class="doc-field-row">
+              <dt>Zone d'intervention</dt>
+              <dd>Pays basque, Charente et toute la France</dd>
+            </div>
+            <div class="doc-field-row">
+              <dt>E-mail</dt>
+              <dd><a href="mailto:bertrand@xipirons.fr">bertrand@xipirons.fr</a></dd>
+            </div>
+            <div class="doc-field-row">
+              <dt>Téléphone &amp; WhatsApp</dt>
+              <dd><a href="tel:+33649111806">+33 6 49 11 18 06</a></dd>
+            </div>
+            <div class="doc-field-row">
+              <dt>Site principal</dt>
+              <dd><a href="https://xipirons.fr" target="_blank" rel="noopener">https://xipirons.fr</a></dd>
+            </div>
+            <div class="doc-field-row">
+              <dt>Identification fiscale</dt>
+              <dd>Les mentions d'immatriculation et de facturation complètes figurent sur chaque devis et facture émis par Bertrand Vernot (communiquées sur simple demande par e-mail).</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section id="hebergement" class="doc-section">
+          <p class="doc-section-kicker">02 · Infrastructure</p>
+          <h2>Hébergement</h2>
+          <dl class="doc-fields">
+            <div class="doc-field-row">
+              <dt>Hébergeur</dt>
+              <dd>GitHub Pages — GitHub, Inc.</dd>
+            </div>
+            <div class="doc-field-row">
+              <dt>Siège social</dt>
+              <dd>88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis</dd>
+            </div>
+            <div class="doc-field-row">
+              <dt>Représentant UE</dt>
+              <dd>GitHub B.V., Prins Bernhardplein 200, 1097 JB Amsterdam, Pays-Bas</dd>
+            </div>
+            <div class="doc-field-row">
+              <dt>Site web</dt>
+              <dd><a href="https://pages.github.com" target="_blank" rel="noopener">https://pages.github.com</a></dd>
+            </div>
+          </dl>
+        </section>
+
+        <section id="statut" class="doc-section">
+          <p class="doc-section-kicker">03 · Cadre métier</p>
+          <h2>Nature des prestations et limite de responsabilité</h2>
+          <p>
+            <strong>Xipirons</strong> intervient exclusivement en qualité de <strong>prestataire technique</strong> pour la conception, le développement et la mise en ligne d'interfaces web, de studios 3D cadastrés et d'outils numériques dédiés aux professionnels de l'immobilier (agences, mandataires, constructeurs CCMI, lotisseurs, aménageurs, études notariales) et aux particuliers.
+          </p>
+          <p>
+            Xipirons n'exerce aucune activité d'agent immobilier, de mandataire, de courtier ou d'intermédiaire au sens de la loi n° 70-9 du 2 janvier 1970 (loi Hoguet) et ne perçoit aucune commission sur les ventes ou signatures immobilières.
+          </p>
+          <p>
+            Les fourchettes tarifaires publiées sur ce site sont exprimées en euros hors taxes (HT) à titre indicatif et font systématiquement l'objet d'un devis écrit précisant le périmètre exact avant tout démarrage.
+          </p>
+        </section>
+
+        <section id="donnees-publiques" class="doc-section">
+          <p class="doc-section-kicker">04 · Sources ouvertes &amp; urbanisme</p>
+          <h2>Données publiques IGN, DGFiP et règles d'urbanisme</h2>
+          <p>
+            Les démonstrateurs et studios 3D conçus par Xipirons s'appuient sur des jeux de données publiques ouverts réutilisés conformément à la <strong>Licence Ouverte v2.0 (Etalab)</strong> :
+          </p>
+          <ul>
+            <li><strong>Cadastre :</strong> Plan cadastral informatisé (PCI), Direction générale des Finances publiques (DGFiP) / Etalab.</li>
+            <li><strong>Cartographie, relief et bâti :</strong> IGN Géoplateforme (BD ORTHO, RGE ALTI, BD TOPO, Admin Express).</li>
+            <li><strong>Statistiques locales :</strong> Insee (recensement officiel de la population).</li>
+            <li><strong>Urbanisme (PLU / PLUi) :</strong> règles de zone intégrées à titre d'aide à la projection.</li>
+          </ul>
+          <p>
+            Les simulations d'implantation, d'ensoleillement, de distances, de coûts de viabilisation ou de financement (dont le Prêt à Taux Zéro — PTZ) sont fournies à titre purement indicatif. <strong>Seuls le bornage réalisé par un géomètre-expert, le certificat d'urbanisme (CUa/CUb), le permis de construire et les devis ou offres bancaires définitifs font foi.</strong>
+          </p>
+        </section>
+
+        <section id="ai-act" class="doc-section">
+          <p class="doc-section-kicker">05 · Règlement (UE) 2024/1689</p>
+          <h2>Transparence sur l'intelligence artificielle (AI Act, Art. 50)</h2>
+          <p>
+            Conformément à l'article 50 du règlement européen sur l'intelligence artificielle (<strong>AI Act</strong>), Xipirons applique une politique de transparence explicite sur les contenus générés ou assistés par IA :
+          </p>
+          <ul>
+            <li>Les visuels photoréalistes de projection architecturale présentés dans l'étude de cas (projections de maisons charentaise et contemporaine sur le terrain de Saint-Sornin) sont générés par IA à partir de la scène 3D cadastrée et portent systématiquement la mention lisible <strong>« Illustration non contractuelle générée par IA »</strong>.</li>
+            <li>Les volumes 3D manipulés dans le studio interactif constituent des maquettes d'étude non contractuelles.</li>
+            <li>Lorsque l'option <strong>Agent Qualification IA 24/7</strong> est mise en œuvre pour un client professionnel, l'utilisateur final est informé dès son premier message qu'il interagit avec un assistant automatisé.</li>
+          </ul>
+          <div class="doc-callout">
+            <p class="doc-callout-title">Engagement Xipirons</p>
+            <p>
+              L'IA est utilisée pour accélérer la projection visuelle et la qualification factuelle, jamais pour dissimuler l'état réel d'une parcelle ou masquer une contrainte d'urbanisme. Sur le démonstrateur de Saint-Sornin, les limites cadastrales réelles (<strong>ZH 193</strong> et <strong>ZH 194</strong>) sont affichées et la bande voisine hors vente (<strong>ZH 212</strong>) est explicitement exclue.
+            </p>
+          </div>
+        </section>
+
+        <section id="propriete" class="doc-section">
+          <p class="doc-section-kicker">06 · Droits d'auteur &amp; licences</p>
+          <h2>Propriété intellectuelle</h2>
+          <p>
+            L'ensemble des textes, développements, architectures 3D, éléments graphiques, logotype Xipirons et mascotte Txipi présents sur <code>immo.xipirons.fr</code> sont la propriété exclusive de Xipirons / Bertrand Vernot, sauf mention contraire. Toute reproduction, représentation ou réutilisation sans autorisation écrite préalable est interdite.
+          </p>
+          <p>
+            Les polices typographiques auto-hébergées <strong>Mona Sans</strong> et <strong>JetBrains Mono</strong> sont distribuées sous licence libre <strong>SIL Open Font License 1.1</strong>.
+          </p>
+        </section>
+
+        <section id="donnees-perso" class="doc-section">
+          <p class="doc-section-kicker">07 · Vie privée</p>
+          <h2>Données personnelles</h2>
+          <p>
+            Le présent site statique ne dépose aucun cookie publicitaire ou de suivi d'audience et n'héberge aucun formulaire stockant vos données en base. Pour connaître en détail le traitement des échanges envoyés par e-mail ou WhatsApp ainsi que vos droits RGPD, consultez la page <a href="confidentialite.html">Politique de confidentialité</a>.
+          </p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="doc-footer">
+    <div class="doc-container doc-footer-inner">
+      <div class="doc-footer-brand">
+        <a href="./" aria-label="Xipirons Immobilier">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 232 170" role="img" aria-hidden="true">
+            <g fill="none" stroke="currentColor">
+              <clipPath id="ml-f-xipi"><rect x="0" y="18" width="176" height="62.5"/></clipPath>
+              <g clip-path="url(#ml-f-xipi)" stroke-linecap="butt" stroke-linejoin="round">
+                <path d="M10.5 14.7 L54 83.3" stroke-width="11.6"/>
+                <path d="M54 14.7 L11 83.3" stroke-width="11.6"/>
+                <path d="M72.8 18 V80.5" stroke-width="13"/>
+                <path d="M98.8 18 V80.5" stroke-width="13"/>
+                <path d="M92.3 24 H113 A15.7 15 0 0 1 113 54 H92.3" stroke-width="12.2"/>
+                <path d="M151.5 18 V80.5" stroke-width="13"/>
+              </g>
+              <path d="M6 92.5 H228" stroke-width="9.6" stroke-linecap="butt"/>
+              <clipPath id="ml-f-rons"><rect x="0" y="104" width="232" height="63"/></clipPath>
+              <g clip-path="url(#ml-f-rons)" stroke-linecap="butt" stroke-linejoin="round">
+                <path d="M11.5 104 V167" stroke-width="13"/>
+                <path d="M5 110 H28 A14.8 14.6 0 0 1 28 139.2 H5" stroke-width="12.2"/>
+                <path d="M32.4 136.5 L46 170" stroke-width="13.5"/>
+                <path d="M85.5 110.8 A21.6 24.7 0 1 0 85.5 160.2 A21.6 24.7 0 1 0 85.5 110.8" stroke-width="13.4"/>
+                <path d="M129.2 104 V167" stroke-width="12.4"/>
+                <path d="M130 101 L165.4 170" stroke-width="12.6"/>
+                <path d="M166.6 104 V167" stroke-width="13"/>
+                <path d="M220.5 119 C217.5 112.5 211.5 110.3 204 110.3 C195 110.3 189.6 115.2 189.6 121.8 C189.6 130 197 132.6 204.5 135.4 C213.5 138.6 220.7 141.8 220.7 149.8 C220.7 156.8 213.8 160.8 204 160.8 C195.5 160.8 189.8 157 186.6 149.5" stroke-width="12.6"/>
+              </g>
+              <path d="M200 0 C187.5 0 179.5 11 179.2 28 C179 42 181.5 52 184.5 60.5 C186 64 214 64 215.5 60.5 C218.5 52 221 42 220.8 28 C220.5 11 212.5 0 200 0 Z M189.8 47.8 C192 47.8 193.2 50.5 193.2 53.6 C193.2 56.8 192 59.4 189.8 59.4 C187.6 59.4 186.6 56.8 186.6 53.6 C186.6 50.5 187.6 47.8 189.8 47.8 Z M210.2 47.8 C212.4 47.8 213.4 50.5 213.4 53.6 C213.4 56.8 212.4 59.4 210.2 59.4 C208 59.4 206.8 56.8 206.8 53.6 C206.8 50.5 208 47.8 210.2 47.8 Z" fill="currentColor" stroke="none" fill-rule="evenodd"/>
+              <g stroke-linecap="round">
+                <path d="M199 64.5 C191 67.5 181 67 177 60.8" stroke-width="6.4"/>
+                <path d="M201 64.5 C209 67.5 219 67 223 60.8" stroke-width="6.4"/>
+                <path d="M199 71.3 C193 72.8 185 72.8 180.5 71.5" stroke-width="5.4"/>
+                <path d="M201 71.3 C207 72.8 215 72.8 219.5 71.5" stroke-width="5.4"/>
+                <path d="M199.2 74 C197 77.5 192.5 76.8 189.2 80" stroke-width="5.2"/>
+                <path d="M200.8 74 C203 77.5 207.5 76.8 210.8 80" stroke-width="5.2"/>
+              </g>
+            </g>
+          </svg>
+        </a>
+        <p class="doc-footer-baseline">Internet à la sauce basque</p>
+      </div>
+
+      <nav class="doc-footer-links" aria-label="Liens utiles">
+        <a href="./">Accueil Immobilier</a>
+        <a href="https://xipirons.fr" target="_blank" rel="noopener">xipirons.fr</a>
+        <a href="https://terrain-saint-sornin.xipirons.fr/" target="_blank" rel="noopener">Démo Saint-Sornin</a>
+        <a href="mentions-legales.html" aria-current="page">Mentions légales</a>
+        <a href="confidentialite.html">Confidentialité</a>
+        <a href="mailto:bertrand@xipirons.fr">bertrand@xipirons.fr</a>
+      </nav>
+
+      <p class="doc-footer-note">
+        Bertrand Vernot · Xipirons — Données publiques DGFiP (PCI) &amp; IGN Géoplateforme (Licence Ouverte v2.0) · Conformité AI Act Art. 50.
+      </p>
+    </div>
+  </footer>
+</body>
+</html>
